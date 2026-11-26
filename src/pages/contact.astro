@@ -1,0 +1,108 @@
+---
+// src/pages/contact.astro
+import BaseLayout from '../layouts/BaseLayout.astro';
+import siteData from '../data/site.json';
+
+const { siteName } = siteData;
+---
+
+<BaseLayout title={siteName + ' - Contact'} description={siteName + ' - 24/7 DFW water heater emergency dispatch. Call (214) 555-0100 for immediate assistance.'} brandName={siteName}>
+  <section class="hero hero--contact">
+    <div class="container">
+      <span class="hero-eyebrow">Contact</span>
+      <h1>Get Your Free Estimate</h1>
+      <p class="hero-subtitle">24/7 emergency dispatch. Call us anytime — even at 3am.</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Our Service Area</h2>
+          <p>We proudly serve our customers across 15+ DFW cities:</p>
+          <ul class="service-list">
+            <li>Dallas</li>
+            <li>Plano</li>
+            <li>Frisco</li>
+            <li>Fort Worth</li>
+            <li>Carrollton</li>
+            <li>McKinney</li>
+            <li>Irving</li>
+            <li>Garland</li>
+            <li>Richardson</li>
+            <li>Arlington</li>
+            <li>Mesquite</li>
+            <li>Denton</li>
+            <li>Addison</li>
+            <li>Grand Prairie</li>
+            <li>Lowell</li>
+          </ul>
+        </div>
+        <div class="contact-form">
+          <h2>Send Us a Message</h2>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" required placeholder="(214) 555-0100">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="repair">Water Heater Repair</option>
+                <option value="replacement">Water Heater Replacement</option>
+                <option value="tankless">Tankless Installation</option>
+                <option value="emergency">Emergency Repair</option>
+                <option value="maintenance">Tankless Maintenance</option>
+                <option value="commercial">Commercial Services</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Describe your water heater issue..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message →</button>
+            <p class="form-note">We'll respond within 30 minutes during business hours.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-hero">
+    <div class="container">
+      <span class="hero-eyebrow">Quick Contact</span>
+      <div class="contact-quick">
+        <div class="quick-item">
+          <span class="quick-icon">📞</span>
+          <div class="quick-text">
+            <span class="quick-label">24/7 Emergency Dispatch</span>
+            <span class="quick-value">(214) 555-0100</span>
+          </div>
+        </div>
+        <div class="quick-item">
+          <span class="quick-icon">✉️</span>
+          <div class="quick-text">
+            <span class="quick-label">Email</span>
+            <span class="quick-value">hello@dfwrapidwh.com</span>
+          </div>
+        </div>
+        <div class="quick-item">
+          <span class="quick-icon">📍</span>
+          <div class="quick-text">
+            <span class="quick-label">Service Area</span>
+            <span class="quick-value">Dallas, Plano, Frisco, Fort Worth, Carrollton, McKinney + 11 more</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

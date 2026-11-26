@@ -1,0 +1,115 @@
+---
+// src/pages/about.astro
+import BaseLayout from '../layouts/BaseLayout.astro';
+import siteData from '../data/site.json';
+
+const { siteName } = siteData;
+---
+
+<BaseLayout title={siteName + ' - About Us'} description="Licensed & insured DFW water heater specialists serving 15+ cities across the Metroplex." brandName={siteName}>
+  <section class="hero hero--about">
+    <div class="container">
+      <span class="hero-eyebrow">About Us</span>
+      <h1>Your Trusted DFW Water Heater Experts</h1>
+      <p class="hero-subtitle">Serving Dallas, Plano, Frisco, Fort Worth & 11 more cities for over 25 years.</p>
+    </div>
+  </section>
+
+  <section class="about-hero">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="hero-eyebrow">Why Choose DFW Rapid Water Heater Pros</span>
+          <h1>Your Local DFW Water Heater Specialists</h1>
+          <p>
+            Founded in 1998, DFW Rapid Water Heater Pros has grown from a one-truck operation into
+            the DFW's most trusted water heater service provider. We're locally owned, fully licensed,
+            and insured — with a simple promise: get it fixed right the first time, or it's free.
+          </p>
+          <p>
+            Every customer receives a <strong>30-minute emergency dispatch</strong>, <strong>flat-rate pricing</strong>,
+            and a <strong>4.9★ average rating</strong> from 2,500+ happy customers across 15 cities.
+            Our technicians are background-checked, uniformed, and carry professional liability insurance.
+          </p>
+        </div>
+        <div class="about-visual">
+          <div class="stats-box">
+            <div class="stat">
+              <span class="stat-number">25+</span>
+              <span class="stat-label">Years in Business</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">15+</span>
+              <span class="stat-label">DFW Cities Served</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">4.9★</span>
+              <span class="stat-label">Customer Rating</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">2,500+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">30</span>
+              <span class="stat-label">Min. Emergency Response</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values-section">
+    <div class="container">
+      <h2 class="section-title">Our Core Values</h2>
+      <div class="values-grid">
+        <div class="value-item">
+          <span class="value-icon">⚡</span>
+          <h3>30-Minute Dispatch</h3>
+          <p>We don't just say it — we deliver. Our fleet is on standby 24/7 with a 30-minute arrival commitment.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">💰</span>
+          <h3>Flat-Rate Pricing</h3>
+          <p>No hidden fees, no estimates, no surprises. Get the exact price upfront before we start work.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">🔧</span>
+          <h3>100% Specialists</h3>
+          <p>Every technician is a water heater specialist — not a generalist. Advanced training + years of experience.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">✅</span>
+          <h3>Licensed & Insured</h3>
+          <p>Fully licensed and insured for your peace of mind. Customer rated 4.9★ out of 5 stars.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">🚚</span>
+          <h3>Same-Day Service</h3>
+          <p>Most repairs and replacements are completed same-day. Emergency service 24/7, 365 days.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">📦</span>
+          <h3>Hassle-Free Disposal</h3>
+          <p>We haul away your old unit at no extra cost. No waste, no extra trips, no extra charges.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cities-section">
+    <div class="container">
+      <h2 class="section-title">Serving the DFW Metroplex</h2>
+      <p class="section-subtitle">We're here where you need us, from the Panhandle to the Coast</p>
+      <div class="cities-grid">
+        <a href="/cities/dallas" class="city-card"><span class="city-name">Dallas</span><span class="city-state">TX</span></a>
+        <a href="/cities/plano" class="city-card"><span class="city-name">Plano</span><span class="city-state">TX</span></a>
+        <a href="/cities/frisco" class="city-card"><span class="city-name">Frisco</span><span class="city-state">TX</span></a>
+        <a href="/cities/fort-worth" class="city-card"><span class="city-name">Fort Worth</span><span class="city-state">TX</span></a>
+        <a href="/cities/carrollton" class="city-card"><span class="city-name">Carrollton</span><span class="city-state">TX</span></a>
+        <a href="/cities/mckinney" class="city-card"><span class="city-name">McKinney</span><span class="city-state">TX</span></a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

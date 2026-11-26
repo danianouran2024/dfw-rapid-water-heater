@@ -1,0 +1,94 @@
+---
+// src/layouts/BaseLayout.astro
+const { title, description, brandName } = Astro.props;
+console.log('[BaseLayout] title:', title, '| description:', description, '| brandName:', brandName);
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content={description}>
+  <title>{title}</title>
+  <link rel="stylesheet" href="/src/styles/global.css">
+  <!-- Google Fonts: Inter + Source Sans 3 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body data-theme="water-heater">
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <span class="logo-icon">🔥</span>
+        <span class="logo-text">
+          <span class="logo-name">DFW Rapid Water Heater Pros</span>
+          <span class="logo-tagline">Emergency &amp; 30-Min Dispatch</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="/" class="nav-link active">Home</a>
+        <a href="/services" class="nav-link">Services</a>
+        <a href="/cities" class="nav-link">Cities</a>
+        <a href="/contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="/contact" class="btn btn-primary btn-sm">Free Quote</a>
+        <a href="/contact" class="nav-link">(214) 555-0100</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <slot></slot>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>{brandName}</h4>
+          <p>
+            Fast, reliable water heater repair &amp; replacement across the DFW Metroplex.
+            30-minute emergency dispatch, flat-rate pricing, 4.9★ rated.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/services">Services</a></li>
+            <li><a href="/cities">Cities</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="/service/repair">Water Heater Repair</a></li>
+            <li><a href="/service/replacement">Water Heater Replacement</a></li>
+            <li><a href="/service/tankless">Tankless Installation</a></li>
+            <li><a href="/service/emergency">Emergency Repair</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <address>
+            24/7 Emergency Dispatch<br>
+            (214) 555-0100<br>
+            <a href="mailto:hello@dfwrapidwh.com">hello@dfwrapidwh.com</a>
+          </address>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DFW Rapid Water Heater Pros. All rights reserved.</p>
+        <p>Licensed &amp; Insured. Serving DFW since 1998.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

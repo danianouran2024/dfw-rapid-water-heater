@@ -1,0 +1,178 @@
+---
+// src/pages/index.astro
+import BaseLayout from '../layouts/BaseLayout.astro';
+import siteData from '../data/site.json';
+
+const { siteName, siteDescription, servicePages } = siteData;
+const heroTitle = siteName + ' — 30-Min DFW Dispatch';
+---
+
+<BaseLayout title={heroTitle} description={siteDescription} brandName={siteName}>
+  <section class="hero hero--home">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="hero-eyebrow">24/7 Emergency Dispatch &bull; 30-Min Response</span>
+        <h1>{heroTitle}</h1>
+        <p class="hero-subtitle">
+          Fast, reliable water heater repair &amp; replacement across 15 DFW cities.
+          Flat-rate pricing. 4.9&star; rated. Licensed &amp; insured.
+        </p>
+        <div class="hero-actions">
+          <a href="/contact" class="btn btn-primary btn-lg">Get Free Quote</a>
+          <a href="/service/repair" class="btn btn-outline btn-lg">Service Page</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="/design/images/hero_1200x600.webp" alt="DFW Rapid Water Heater Pros - Emergency water heater repair team" class="hero-image">
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">DFW Cities Served</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">30&Prime;</span>
+          <span class="stat-label">Min. Response Time</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">4.9&star;</span>
+          <span class="stat-label">Customer Rating</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Specialists</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-section">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">Licensed &amp; insured specialists waiting to help</p>
+      <div class="services-grid">
+        <a href="/service/repair" class="card card--service">
+          <div class="card-icon">
+            <img src="/design/images/service-repair.svg" alt="Water Heater Repair icon">
+          </div>
+          <h3>Water Heater Repair</h3>
+          <p>Quick diagnosis &amp; repair for all brands and models.</p>
+          <span class="card-badge">Most Popular</span>
+        </a>
+        <a href="/service/replacement" class="card card--service">
+          <div class="card-icon">
+            <img src="/design/images/service-replacement.svg" alt="Water Heater Replacement icon">
+          </div>
+          <h3>Water Heater Replacement</h3>
+          <p>Same-day replacement with code-compliant installation.</p>
+        </a>
+        <a href="/service/tankless" class="card card--service">
+          <div class="card-icon">
+            <img src="/design/images/service-tankless.svg" alt="Tankless Installation icon">
+          </div>
+          <h3>Tankless Installation</h3>
+          <p>Instant hot water with tankless water heaters.</p>
+        </a>
+        <a href="/service/emergency" class="card card--service">
+          <div class="card-icon">
+            <img src="/design/images/service-emergency.svg" alt="Emergency Repair icon">
+          </div>
+          <h3>Emergency Repair</h3>
+          <p>24/7 emergency service for sudden water heater failures.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cities-section">
+    <div class="container">
+      <h2 class="section-title">Serving 15 DFW Cities</h2>
+      <div class="cities-grid">
+        <a href="/cities/dallas" class="city-card">
+          <div class="city-icon">
+            <img src="/design/images/dallas.svg" alt="Dallas, TX">
+          </div>
+          <span class="city-name">Dallas</span>
+          <span class="city-state">TX</span>
+        </a>
+        <a href="/cities/plano" class="city-card">
+          <div class="city-icon">
+            <img src="/design/images/plano.svg" alt="Plano, TX">
+          </div>
+          <span class="city-name">Plano</span>
+          <span class="city-state">TX</span>
+        </a>
+        <a href="/cities/frisco" class="city-card">
+          <div class="city-icon">
+            <img src="/design/images/frisco.svg" alt="Frisco, TX">
+          </div>
+          <span class="city-name">Frisco</span>
+          <span class="city-state">TX</span>
+        </a>
+        <a href="/cities/fort-worth" class="city-card">
+          <div class="city-icon">
+            <img src="/design/images/fort-worth.svg" alt="Fort Worth, TX">
+          </div>
+          <span class="city-name">Fort Worth</span>
+          <span class="city-state">TX</span>
+        </a>
+        <a href="/cities/carrollton" class="city-card">
+          <div class="city-icon">
+            <img src="/design/images/carrollton.svg" alt="Carrollton, TX">
+          </div>
+          <span class="city-name">Carrollton</span>
+          <span class="city-state">TX</span>
+        </a>
+        <a href="/cities/mckinney" class="city-card">
+          <div class="city-icon">
+            <img src="/design/images/mckinney.svg" alt="McKinney, TX">
+          </div>
+          <span class="city-name">McKinney</span>
+          <span class="city-state">TX</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials-section">
+    <div class="container">
+      <h2 class="section-title">What Our Customers Say</h2>
+      <div class="testimonials-grid">
+        <figure class="testimonial">
+          <div class="testimonial-stars">★★★★★</div>
+          <img src="/design/images/avatar-sarah.webp" alt="Sarah M. - Dallas" class="testimonial-avatar">
+          <blockquote>&ldquo;Called at 8pm for a leaking water heater. They were there in 20 minutes and fixed it before midnight. Excellent service!&rdquo;</blockquote>
+          <figcaption>&mdash; Sarah M., Dallas, TX</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <div class="testimonial-stars">★★★★★</div>
+          <img src="/design/images/avatar-mike.webp" alt="Mike T. - Plano" class="testimonial-avatar">
+          <blockquote>&ldquo;Replaced our old tank with a tankless unit. Installation was clean, fast, and the savings on our gas bill are noticeable.&rdquo;</blockquote>
+          <figcaption>&mdash; Mike T., Plano, TX</figcaption>
+        </figure>
+        <figure class="testimonial">
+          <div class="testimonial-stars">★★★★★</div>
+          <img src="/design/images/avatar-jessica.webp" alt="Jessica L. - Frisco" class="testimonial-avatar">
+          <blockquote>&ldquo;24/7 emergency service saved our basement from flooding. Worth every penny.&rdquo;</blockquote>
+          <figcaption>&mdash; Jessica L., Frisco, TX</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-card">
+        <span class="cta-eyebrow">Need 24/7 Service?</span>
+        <h2>Water Heater Emergency? Call Now</h2>
+        <p>30-minute DFW dispatch. Free estimates. No travel fee.</p>
+        <a href="/contact" class="btn btn-primary btn-lg">Call (214) 555-0100</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
